@@ -11,7 +11,7 @@ maintainer = "aoirusann@gmail.com"
 type = "add-on"
 
 # Optional: URL to the extension's documentation
-# website = "https://github.com/yourusername/MaterialViewportVisualizer"
+website = "https://github.com/aoirusann/BlenderExtension_RandomMaterialViewportVisualizer"
 
 # Optional: tags for filtering and searching
 tags = ["Material", "3D View"]
