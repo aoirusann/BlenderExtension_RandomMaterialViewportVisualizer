@@ -1,0 +1,30 @@
+schema_version = "1.0.0"
+
+# Example of manifest file for a Blender extension
+
+id = "aoiru_random_material_viewport_visualizer"
+name = "[AOIRU] Random Material Viewport Visualizer"
+version = "1.0.0"
+tagline = "Randomly assign viewport colors to materials"
+maintainer = "aoirusann@gmail.com"
+# Supported types: "add-on", "theme"
+type = "add-on"
+
+# Optional: URL to the extension's documentation
+# website = "https://github.com/yourusername/MaterialViewportVisualizer"
+
+# Optional: tags for filtering and searching
+tags = ["Material", "3D View"]
+
+blender_version_min = "4.2.0"
+
+# Optional: License identifier
+license = ["SPDX:GPL-3.0-or-later"]
+
+# Optional: Copyright
+# copyright = ["2024 Your Name"]
+
+# Optional: Permissions
+# permissions = ["network", "files", "clipboard"]
+
+
